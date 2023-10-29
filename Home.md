@@ -1,0 +1,8 @@
+# Pruebas Automatizadas
+## Integrantes
+| Nombre | Correo |
+|--------|--------|
+| Andersen Castañeda | ad.castaneda2@uniandes.edu.co |
+| Alex Santiago Meneses Sanchez | a.menesess@uniandes.edu.co |
+| Cristian Camilo Pinzón Hernández | cc.pinzonh1@uniandes.edu.co |
+| Juan Carlos De Jesus Mirelles | j.dejesus@uniandes.edu.co |
