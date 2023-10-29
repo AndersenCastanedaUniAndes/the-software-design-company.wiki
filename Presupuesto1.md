@@ -134,6 +134,9 @@ Pruebas exploratorias manuales y unitarias sobre las siguientes funcionalidades:
 - Ver perfil de usuario
 - Editar perfil de usuario
 
+[Planeación](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+1)
+
+
 ### Iteración #2
 Pruebas exploratorias manuales y unitarias sobre las siguientes funcionalidades:
 
@@ -143,6 +146,8 @@ Pruebas exploratorias manuales y unitarias sobre las siguientes funcionalidades:
 - Crear nuevo post
 - Editar un post existente
 - Modificar un post existente
+
+[Planeación](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+2)
 
 ### Iteración #3
 Pruebas exploratorias manuales y unitarias sobre las siguientes funcionalidades: 
@@ -154,6 +159,8 @@ Pruebas exploratorias manuales y unitarias sobre las siguientes funcionalidades:
 - Crear una nueva página
 - Editar una página existente
 
+[Planeación](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+3)
+
 ### Iteración #4
 Pruebas exploratorias manuales y unitarias sobre las siguientes 	funcionalidades:
 
@@ -164,3 +171,5 @@ Pruebas exploratorias manuales y unitarias sobre las siguientes 	funcionalidades
 - Editar un post existente
 - Personalizar diseño y marca
 - Personalizar página de inicio
+
+[Planeación](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+4)
