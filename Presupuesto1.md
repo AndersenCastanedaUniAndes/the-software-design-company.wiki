@@ -1,5 +1,8 @@
 # Estrategia de Pruebas Presupuesto 1
 
+## Presentación de presupuesto
+[Vídeo presentación](https://drive.google.com/file/d/18cNwhcnrTJ5I490TEy4dHZByNAOjWqKO/view?usp=sharing)
+
 ## Aplicación Bajo Pruebas
 
 ### Nombre Aplicación
