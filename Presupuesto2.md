@@ -114,7 +114,16 @@ Los costos fueron calculados con la conversión actual de moneda a la hora de cr
 
 Cotización del dólar en Colombia. Tomada de Dólar TRM Hoy en Colombia [(dolar-colombia.com)](https://www.dolar-colombia.com/2023-10-27)
 
-Los ingenieros automatizadores juniors son provistos por el cliente y los gastos salariales son gestionados por el este también.
+Basado en la información provista por Computrabajo, se estima el costo del profesional de la siguiente manera:
+
+<img width="375" alt="Captura de Pantalla 2023-11-03 a la(s) 8 41 05 p m" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142068448/5acf057e-dfd7-4b24-8ceb-7bf5db0bb221">
+
+
+
+|  Descripción                       | Costo por hora  | Costo por 30 horas   |
+|------------------------------------|---------------- |----------------------|
+|  Automatizador junior              | 12.380 COP      | 371,400 COP          |
+|  **Total**                         | 12.380 COP      | **371,400 COP**      |
 
 
 
