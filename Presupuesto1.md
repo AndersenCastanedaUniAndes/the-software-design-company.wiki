@@ -141,7 +141,9 @@ Servicio / curso de capacitación para la calidad de software se describe de la 
 | Configuración y ejecución de pruebas automáticas. Monkeys y Rippers | 3 |
 | Documentación de evidencias y resultados | 2 |
 
-* Con respecto a la distribución de horas/máquina, cada ingeniero tiene hasta 10 horas diarias por iteración para el uso de las maquinas.
+* Con respecto a la distribución de horas/máquina, cada ingeniero tiene hasta 5 horas diarias por iteración para el uso de las maquinas en pruebas exploratorias manuales.
+
+* Con respecto a la distribución de horas/máquina, las pruebas automáticas podrán usar hasta 5 horas diarias por iteración de la quota total del tiempo disponible.
 
 ### Distribución en formato excel.
 <img width="1155" alt="Captura de Pantalla 2023-11-03 a la(s) 8 54 25 p m" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142068448/ff546948-9c2e-47c7-94a4-88ee98c82f2b">
