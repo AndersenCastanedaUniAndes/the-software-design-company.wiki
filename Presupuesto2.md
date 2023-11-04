@@ -138,11 +138,46 @@ Basado en la información provista por Computrabajo, se estima el costo del prof
 | Sistema | Positivo y negativo | Automatización | Garantizar todas las respuestas funcionales positivas y negativas del producto. |
 | Sistema | Positivo y negativo | Manual | Garantizar todas las respuestas funcionales positivas y negativas del producto. |
 | Sistema | Record & Replay | Automatización | Validar el correcto funcionamiento de la aplicación. |
+| Sistema | Caja negra | Automáticas | Monkeys: Encontrar casos extremos en los flujos de la aplicación.
+| Sistema | Caja negra | Automáticas | Ripper: Encontrar y dejar en evidencia flujos alternativos de la aplicación. Aumento de la cobertura de pruebas.
+
+
 
 ## Distribución de Esfuerzo
-Se propone distribuir el esfuerzo de pruebas manuales y automatizadas para el equipo de outsourcing y el ingeniero automatizador junior con enfoque en método de pruebas continuas. Se descarta el uso de pruebas automatizadas de integración y de sistemas (e2e, de reconocimiento, etc.) por limitaciones de costo y tiempo, así como la complejidad funcional del producto. Cada sub ítem de cada iteración tiene una intensidad de 5horas/persona (2.5 horas dedicadas a pruebas manuales, 2.5 horas dedicadas a pruebas automatizadas, documentación y generación de evidencias de las funcionalidades) para el personal de outsourcing, mientras que el ingeniero automatizador junior estaría dedicado en la última iteración a realización de pruebas unitarias y manuales con una dedicación similar (2.5 horas dedicadas a pruebas exploratorias y 2.5 horas dedicadas a  documentación y generación de evidencias de las funcionalidades).
+Se propone distribuir el esfuerzo en 20% pruebas manuales y 80% en pruebas automatizadas y en pruebas automáticas en combinación con herramientas de integración y despliegue continuo. Esto con el fin de seguir los conceptos de la pirámide de automatización.
 
-Con respecto a la distribución de horas/máquina, cada ingeniero tiene hasta 20 horas diarias por iteración para el uso de las mismas.
+<img width="395" alt="image" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142267769/5e14ef3e-d3ff-4366-81ef-3c87b64b3555">
+
+
+Se recomienda enfoque en método de pruebas continuas.
+
+Para cada profesional de QA outsourcing se sugiere la siguiente distribución en horas por día:
+
+Actividad | Horas
+-- | --
+Pruebas exploratorias manuales | 1.5
+Configuración y ejecución de pruebas automáticas. Monkeys y Rippers | 3.5
+Documentación de evidencias y resultados | 2
+
+Para el profesional de QA se sugiere implementar la siguiente distribución por día en la última iteración:
+
+Actividad | Horas
+-- | --
+Pruebas exploratorias manuales | 4
+Documentación de evidencias y resultados | 2
+
+Con respecto a la distribución de horas/máquina, cada ingeniero tiene hasta 4 horas diarias por iteración para el uso de las maquinas en pruebas exploratorias manuales.
+
+Con respecto a la distribución de horas/máquina, las pruebas automáticas podrán usar hasta 16 horas diarias por iteración de la quota total del tiempo disponible.
+
+
+### Distribución en formato excel.
+**MISING**
+
+### Distribución en formato Gantt o Roadmap.
+**MISING**
+
+### Distribución en texto.
 
 ### Iteración #1
 Configuración de herramientas para el agilismo. 
