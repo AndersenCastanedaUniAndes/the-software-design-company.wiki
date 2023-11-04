@@ -83,7 +83,8 @@ Generar banco de conocimiento y bitácora de defectos funcionales de las nuevas 
 ## Duración de la iteración de pruebas
 4 semanas, 7 horas laborales por día.
 
-## Presupuesto de pruebas: N/A
+## Presupuesto de pruebas:
+
 ### Recursos Humanos
 El equipo de pruebas estará conformado por tres ingenieros automatizadores junior con experiencia previa en pruebas manuales y capacitación en pruebas automatizadas, cada ingeniero dedicará 50 horas para el proceso de pruebas.
 
@@ -93,7 +94,18 @@ El equipo de pruebas cuenta con 200 horas máquina, distribuidas en 3 máquinas 
 <img width="1134" alt="Captura de pantalla 2023-10-29 a la(s) 13 40 34" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142438341/2a73faee-be95-46c7-b7a5-07f59a29f308">
 
 ### Recursos Económicos para la contratación de servicios/personal
-Los ingenieros automatizadores juniors son provistos por el cliente y los gastos salariales son gestionados por el mismo.  
+Basado en la información provista por Computrabajo, se estima los costos de los profesionales de la siguiente manera:
+
+<img width="375" alt="Captura de Pantalla 2023-11-03 a la(s) 8 41 05 p m" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142068448/5acf057e-dfd7-4b24-8ceb-7bf5db0bb221">
+
+
+
+|  Descripción                       | Costo por mes  |
+|------------------------------------|--------------------|
+|  Automatizador junior              | 1.980.779 COP  |
+|  Automatizador junior              | 1.980.779 COP  |
+|  Automatizador junior              | 1.980.779 COP  |
+|  **Total**                         | **5.942.337 COP**| 
 
 Servicio / curso de capacitación para la calidad de software se describe de la siguiente manera:
 [Curso](https://www.udemy.com/course/calidad-de-software/)
