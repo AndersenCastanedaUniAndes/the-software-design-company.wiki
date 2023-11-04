@@ -12,7 +12,7 @@
 
 [ Presupuesto 2 ](Presupuesto2)
 
-## Reporte ejecución pruebas aleatorias y sistematicas ("monkeys", "rippers)
+## Reporte ejecución pruebas aleatorias y sistematicas - "monkeys" - "rippers".
 
 [ Reporte ](ReportePruebas)
 
