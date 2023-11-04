@@ -144,14 +144,14 @@ Basado en la información provista por Computrabajo, se estima el costo del prof
 
 
 ## Distribución de Esfuerzo
-Se propone distribuir el esfuerzo en 20% pruebas manuales y 80% en pruebas automatizadas y en pruebas automáticas en combinación con herramientas de integración y despliegue continuo. Esto con el fin de seguir los conceptos de la pirámide de automatización.
+* Se propone distribuir el esfuerzo en 20% pruebas manuales y 80% en pruebas automatizadas y en pruebas automáticas en combinación con herramientas de integración y despliegue continuo. Esto con el fin de seguir los conceptos de la pirámide de automatización.
 
 <img width="395" alt="image" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142267769/5e14ef3e-d3ff-4366-81ef-3c87b64b3555">
 
 
-Se recomienda enfoque en método de pruebas continuas.
+* Se recomienda enfoque en método de pruebas continuas.
 
-Para cada profesional de QA outsourcing se sugiere la siguiente distribución en horas por día:
+* Para cada profesional de QA outsourcing se sugiere la siguiente distribución en horas por día:
 
 Actividad | Horas
 -- | --
