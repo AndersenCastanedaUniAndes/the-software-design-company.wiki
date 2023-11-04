@@ -125,11 +125,32 @@ Servicio / curso de capacitación para la calidad de software se describe de la 
 | Sistema | Funcionales | Manual | Validar el correcto funcionamiento de la aplicación. |
 | Sistema | Caja negra | Manual | Validar el correcto funcionamiento de la aplicación. |
 | Sistema | Positivo y negativo | Manual | Garantizar todas las respuestas funcionales positivas y negativas del producto. |
+| Sistema | Caja negra  | Automáticas | Monkeys: Encontrar casos extremos en los flujos de la aplicación.                  |  
+| Sistema | Caja negra  | Automáticas | Ripper: Encontrar y dejar en evidencia flujos alternativos de la aplicación. Aumento de la cobertura  de pruebas.       |  
 
 ## Distribución de Esfuerzo
-Se propone distribuir el esfuerzo en 50% pruebas manuales y 50% en pruebas unitarias en combinación herramientas de integración y despliegue continuo con enfoque en método de pruebas continuas. Se descarta el uso de pruebas automatizadas de integración y de sistemas (e2e, de reconocimiento, etc.) por limitaciones de costo y tiempo, así como la complejidad funcional del producto. Cada sub ítem de cada iteración tiene una intensidad de 2horas/persona (1 hora dedicada a pruebas unitarias, 1 hora dedicada pruebas exploratorias).
+* Se propone distribuir el esfuerzo en 30% pruebas manuales y 70% en pruebas automatizadas y en pruebas automáticas en combinación con herramientas de integración y despliegue continuo. 
 
-Con respecto a la distribución de horas/máquina, cada ingeniero tiene hasta 10 horas diarias por iteración para el uso de las mismas.
+* Se recomienda enfoque en método de pruebas continuas. 
+
+* Para cada profesional de QA se sugiere la siguiente distribución en horas por día:
+
+| Actividad | Horas |
+|---------------------------------|--------|
+| Pruebas exploratorias manuales  | 2 |
+| Configuración y ejecución de pruebas automáticas. Monkeys y Rippers | 3 |
+| Documentación de evidencias y resultados | 2 |
+
+* Con respecto a la distribución de horas/máquina, cada ingeniero tiene hasta 10 horas diarias por iteración para el uso de las maquinas.
+
+### Distribución en formato excel.
+<img width="1155" alt="Captura de Pantalla 2023-11-03 a la(s) 8 54 25 p m" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142068448/ff546948-9c2e-47c7-94a4-88ee98c82f2b">
+
+### Distribución en formato Gantt o Roadmap.
+**Tener en cuenta que la pestaña del tipo de vista en github debe estar en ROADMAP**
+https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1
+
+### Distribución en texto 
 
 ### Iteración #1
 Capacitación personal en pruebas para calidad de software:
