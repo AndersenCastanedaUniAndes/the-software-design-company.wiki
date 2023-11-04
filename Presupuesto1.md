@@ -120,8 +120,6 @@ Servicio / curso de capacitación para la calidad de software se describe de la 
 
 | Nivel | Tipo | Técnica | Objetivo |
 |-------|------|---------|----------|
-| Unitarias | Caja blanca | Automatización | Garantizar características funcionales y no funcionales de unidades aisladas de software. |
-| Unitarias | Positivo y negativo | Automatización | Garantizar todas las respuestas funcionales positivas y negativas del producto. |
 | Sistema | Funcionales | Manual | Validar el correcto funcionamiento de la aplicación. |
 | Sistema | Caja negra | Manual | Validar el correcto funcionamiento de la aplicación. |
 | Sistema | Positivo y negativo | Manual | Garantizar todas las respuestas funcionales positivas y negativas del producto. |
@@ -162,7 +160,7 @@ Capacitación personal en pruebas para calidad de software:
 
 Configuración de herramientas para el agilismo. 
 
-Pruebas exploratorias manuales y unitarias sobre las siguientes funcionalidades:
+Pruebas exploratorias manuales y automatizadas sobre las siguientes funcionalidades:
 
 - Inicio de sesión
 - Recuperación de contraseña
@@ -174,7 +172,7 @@ Pruebas exploratorias manuales y unitarias sobre las siguientes funcionalidades:
 
 
 ### Iteración #2
-Pruebas exploratorias manuales y unitarias sobre las siguientes funcionalidades:
+Pruebas exploratorias manuales y automatizadas sobre las siguientes funcionalidades:
 
 - Crear un nuevo miembro
 - Editar miembro existente
@@ -186,7 +184,7 @@ Pruebas exploratorias manuales y unitarias sobre las siguientes funcionalidades:
 [Planeación](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+2)
 
 ### Iteración #3
-Pruebas exploratorias manuales y unitarias sobre las siguientes funcionalidades: 
+Pruebas exploratorias manuales y automatizadas sobre las siguientes funcionalidades: 
 
 - Programar publicación de posts
 - Modificar posts publicados
@@ -198,7 +196,7 @@ Pruebas exploratorias manuales y unitarias sobre las siguientes funcionalidades:
 [Planeación](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+3)
 
 ### Iteración #4
-Pruebas exploratorias manuales y unitarias sobre las siguientes 	funcionalidades:
+Pruebas exploratorias manuales y automatizadas sobre las siguientes 	funcionalidades:
 
 - Navegación de página
 - Visualizar tablero de métricas
