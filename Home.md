@@ -11,3 +11,6 @@
 [ Presupuesto 1 ](Presupuesto1)
 
 [ Presupuesto 2 ](Presupuesto2)
+
+## Reporte ejecución pruebas exploratorias
+[ Reporte ](reportepruebas)
