@@ -94,18 +94,18 @@ El equipo de pruebas cuenta con 200 horas máquina, distribuidas en 3 máquinas 
 <img width="1134" alt="Captura de pantalla 2023-10-29 a la(s) 13 40 34" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142438341/2a73faee-be95-46c7-b7a5-07f59a29f308">
 
 ### Recursos Económicos para la contratación de servicios/personal
-Basado en la información provista por Computrabajo, se estima los costos de los profesionales de la siguiente manera:
+Basado en la información provista por Computrabajo, se estima los costos por hora de los profesionales de la siguiente manera:
 
 <img width="375" alt="Captura de Pantalla 2023-11-03 a la(s) 8 41 05 p m" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142068448/5acf057e-dfd7-4b24-8ceb-7bf5db0bb221">
 
 
 
-|  Descripción                       | Costo por mes  |
-|------------------------------------|--------------------|
-|  Automatizador junior              | 1.980.779 COP  |
-|  Automatizador junior              | 1.980.779 COP  |
-|  Automatizador junior              | 1.980.779 COP  |
-|  **Total**                         | **5.942.337 COP**| 
+|  Descripción                       | Costo por hora  | Costo por 50 horas   |
+|------------------------------------|---------------- |----------------------|
+|  Automatizador junior              | 12.380 COP      |619.000 COP           |
+|  Automatizador junior              | 12.380 COP      |619.000 COP           |
+|  Automatizador junior              | 12.380 COP      |619.000 COP           |
+|  **Total**                         | 37.140 COP      | **1.857.000 COP**    |
 
 Servicio / curso de capacitación para la calidad de software se describe de la siguiente manera:
 [Curso](https://www.udemy.com/course/calidad-de-software/)
