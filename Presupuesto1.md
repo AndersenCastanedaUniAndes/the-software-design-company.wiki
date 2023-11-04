@@ -127,7 +127,9 @@ Servicio / curso de capacitación para la calidad de software se describe de la 
 | Sistema | Caja negra  | Automáticas | Ripper: Encontrar y dejar en evidencia flujos alternativos de la aplicación. Aumento de la cobertura  de pruebas.       |  
 
 ## Distribución de Esfuerzo
-* Se propone distribuir el esfuerzo en 30% pruebas manuales y 70% en pruebas automatizadas y en pruebas automáticas en combinación con herramientas de integración y despliegue continuo. 
+* Se propone distribuir el esfuerzo en 30% pruebas manuales y 70% en pruebas automatizadas y en pruebas automáticas en combinación con herramientas de integración y despliegue continuo. Esto con el fin de seguir los conceptos de la pirámide de automatización.
+
+<img width="395" alt="image" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142267769/5e14ef3e-d3ff-4366-81ef-3c87b64b3555">
 
 * Se recomienda enfoque en método de pruebas continuas. 
 
