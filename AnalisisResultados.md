@@ -32,7 +32,7 @@ Colocar videos
 
 ### **5. Pros y contras de las herramientas**
 
-* **Monkey-Cypress**
+### **5.1. Monkey-Cypress**
 ### Pros:
 * Al estar integrado con Cypress se facilita su ejecución por la facilidad de uso y sintaxis sencilla. 
 
@@ -46,7 +46,7 @@ Colocar videos
 
 * Pocos fiables y dependientes: pueden generar falsos positivos y ser altamente dependientes de un grupo de estados de los elementos UI de una aplicación, lo que significa que su código debe ser modificado constantemente.
 
-* **RIPuppet**
+### **5.2 RIPuppet**
 
 ### Pros: 
 
