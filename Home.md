@@ -10,7 +10,12 @@
 ## Estrategias de Pruebas
 [ Presupuesto 1 ](Presupuesto1)
 
+[Retroalimentación presupuesto 1](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/wiki/Presupuesto1/_compare/d18dad3fec67290866c17da177be97180bf7c9b6...ef598eaaa997e2d64182b69e359ce01373573dc1)
+
 [ Presupuesto 2 ](Presupuesto2)
+
+[Retroalimentación presupuesto 2](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/wiki/Presupuesto2/_compare/776f6cace42d11d34e03e2e4e2c2e9c21edc7235...486cf2cbea8c834048905a8d30d5f2520876c57e)
+
 
 ## Reporte ejecución pruebas aleatorias y sistemáticas
 
