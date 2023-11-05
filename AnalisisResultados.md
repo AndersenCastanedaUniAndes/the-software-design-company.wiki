@@ -50,6 +50,7 @@ El uso de rippers puede generar resultados más significativos con menos falsos 
 **Monkeys**
 - [monkey (sin heuristicas)](
 https://jam.dev/c/85707f21-4bb2-49d5-98a7-14a416248412)
+- [monkey "smart" (con heuristicas)](https://jam.dev/c/f7e603b9-98b3-460c-8642-c969b201d425)
 
 **Rippers**
  - [Evidencia de ejecución  y resultados](https://uniandes-my.sharepoint.com/:v:/g/personal/cc_pinzonh1_uniandes_edu_co/EVhFK3TMuPtBn0ohoC830RgB7s6ToCiRAEPkzcQoKzKYLQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=TOwD71)
