@@ -33,21 +33,24 @@ Durante la ejecución de los dos tipos de pruebas, se hicieron correcciones en e
 
 Colocar videos
 
-### **5. Pros y contras de las herramientas**
+### Ventajas
 
-### **5.1. Monkey-Cypress**
-### Pros:
-* Al estar integrado con Cypress se facilita su ejecución por la facilidad de uso y sintaxis sencilla. 
+* La ejecución, uso y curva de aprendizaje es relativamente sencillo al estar soportado por Cypress.
 
-* La herramienta puede explorar diferentes partes de la aplicación, lo que ayuda a descubrir problemas en partes que pueden haber sido omitidas fácilmente. 
+* La herramienta puede explorar diferentes secciones de la aplicación, lo que ayuda a descubrir casos extremos en partes que pueden haber sido omitidas fácilmente. 
 
-### Contras:
+
+### Desventajas
 
 * Dependiendo de la página donde se utiliza el monkey puede llegar a fallar por ciertas configuraciones como el tipo de scroll que maneje la página. 
 
 * Puede consumir recursos tecnológicos (por ejemplo, horas/maquinas en un proveedor de nube) y generar poco valor a los interesados si los parámetros de configuración prolongan el tiempo de ejecución de los “monkeys”. 
 
-* Pocos fiables y dependientes: pueden generar falsos positivos y ser altamente dependientes de un grupo de estados de los elementos UI de una aplicación, lo que significa que su código debe ser modificado constantemente.
+* Pocos fiables y dependientes: pueden generar falsos positivos y ser altamente dependientes de un grupo de estados de los elementos UI de una aplicación, lo que significa que su código debe ser modificado constantemente. 
+
+
+***
+
 
 ### **5.2 RIPuppet**
 
