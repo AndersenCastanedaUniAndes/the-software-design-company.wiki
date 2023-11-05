@@ -14,16 +14,16 @@ Se ejecutaron pruebas automatizadas utilizando Monkey-Cypress y RIPuppet para la
 
 Ambientes de ejecución y características técnicas:
 
-|       Herramienta  |      Aplicación bajo prueba  |           Dominio      |
+|    Tipo de prueba  |      Aplicación bajo prueba  |           Dominio      |
 |--------------------|:----------------------------:|:----------------------:|
 |      Monkey        |     Ghost                    |     ghost/#/dashboard  |
-|      Smart-monkey  |     Ghost                    |     ghost/#/dashboard  |
+|    Smart-monkey   |     Ghost                    |     ghost/#/dashboard  |
 
 ### **2.2 Pruebas de exploración sistemáticas tipo "Ripping"**
 
-|       Herramienta  |      Aplicación bajo prueba  |      Nodo Inicio      | Niveles de profundidad |
+|    Tipo de prueba  |      Aplicación bajo prueba  |      Nodo Inicio      | Niveles de profundidad |
 |--------------------|----------------------------  |-----------------------|-----|
-|      RIPupet       |     Ghost                    |     ghost#/signin     |   3 |
+|      Ripper        |     Ghost                    |     ghost#/signin     |   3 |
 
 
 ### **2.3 Resultados**
