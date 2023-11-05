@@ -14,6 +14,4 @@
 
 ## Reporte ejecución pruebas aleatorias y sistemáticas
 
-[ Reporte ](ReportePruebas)
-
 [ Análisis de Resultados](AnalisisResultados)
