@@ -18,6 +18,7 @@ Ambientes de ejecución y características técnicas:
 |      Smart-monkey  |     Ghost                    |     ghost/#/dashboard  |
 
 ### **3. Resultados**
+**3.1. Monkeys**
 
 |       Prueba         |                                                                                                                                                         Resultados                                                                                                                                                     |                   Estados               |
 |----------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------:|
@@ -25,6 +26,8 @@ Ambientes de ejecución y características técnicas:
 |      Smart-monkey    |     Durante la ejecución y de acuerdo al log configurado, hubo muchos eventos inválidos o no completados, posiblemente debido al diseño y estado de la aplicación. Distribuir los eventos de una forma u otra nos permite obtener una mayor interacción del monkey con el sistema y tener mayor cobertura de pruebas.  |     Pruebas ejecutadas exitosamente.    |
 
 Durante la ejecución de los dos tipos de pruebas, se hicieron correcciones en el código fuente del “monkey” y de la aplicación bajo pruebas para poder generar resultados más significativos. **Sin embargo, estas situaciones podrían representar consumo de horas/hombres en tareas no contempladas en las estrategias de pruebas.**
+
+**3.2. Ripper**
 
 ### **4. Evidencias**
 
