@@ -1,14 +1,14 @@
 ## 1. Herramientas utilizadas 
 
-**1.1. Monkey-cypress** 
+**1.1 Monkey-cypress** 
 
-**1.2. RIPuppet**
+**1.2 RIPuppet**
 
 ## 2. Descripción de los resultados 
 
 Se ejecutaron pruebas automatizadas utilizando Monkey-Cypress y RIPuppet para la aplicación Web Ghost, con el objetivo de validar funcionalidad y encontrar errores poco comunes en el sistema. 
 
-### **2.1. Pruebas aleatorias de reconocimiento tipo "Monkey"**
+### **2.1 Pruebas aleatorias de reconocimiento tipo "Monkey"**
 
 Ambientes de ejecución y características técnicas:
 
@@ -17,8 +17,8 @@ Ambientes de ejecución y características técnicas:
 |      Monkey        |     Ghost                    |     ghost/#/dashboard  |
 |      Smart-monkey  |     Ghost                    |     ghost/#/dashboard  |
 
-### **3. Resultados**
-**3.1. Monkeys**
+### **2.2 Resultados**
+**Monkeys**
 
 |       Prueba         |                                                                                                                                                         Resultados                                                                                                                                                     |                   Estados               |
 |----------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------:|
@@ -27,20 +27,17 @@ Ambientes de ejecución y características técnicas:
 
 Durante la ejecución de los dos tipos de pruebas, se hicieron correcciones en el código fuente del “monkey” y de la aplicación bajo pruebas para poder generar resultados más significativos. **Sin embargo, estas situaciones podrían representar consumo de horas/hombres en tareas no contempladas en las estrategias de pruebas.**
 
-**3.2. Ripper**
-
-### **4. Evidencias**
+### **2.3 Evidencias**
 
 Colocar videos
 
-### Ventajas
+### **2.4 Ventajas**
 
 * La ejecución, uso y curva de aprendizaje es relativamente sencillo al estar soportado por Cypress.
 
 * La herramienta puede explorar diferentes secciones de la aplicación, lo que ayuda a descubrir casos extremos en partes que pueden haber sido omitidas fácilmente. 
 
-
-### Desventajas
+### **2.5 Desventajas**
 
 * Dependiendo de la página donde se utiliza el monkey puede llegar a fallar por ciertas configuraciones como el tipo de scroll que maneje la página. 
 
