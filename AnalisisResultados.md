@@ -65,3 +65,5 @@ Colocar videos
 
 **Rippers**
 * La herramienta puede requerir servidores potentes para ejecutar pruebas exploratorias a gran escala ya que el consumo de recursos a medida que va aumentando su tamaño es considerable. 
+* La ejecución toma más tiempo que con pruebas aleatorias por la construcción de memoria de eventos y el uso de la heurística. 
+* Si se realiza alguna configuración inadecuada, no se puede saber en qué momento de la ejecución fallo. 
