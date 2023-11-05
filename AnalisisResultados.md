@@ -53,7 +53,9 @@ Colocar videos
 * La herramienta puede explorar diferentes secciones de la aplicación, lo que ayuda a descubrir casos extremos en partes que pueden haber sido omitidas fácilmente. 
 
 **Rippers**
-* Permite un control más detallado sobre el navegador, lo que resulta útil para simular escenarios complejos de usuario. * 
+* Permite un control más detallado sobre el navegador, lo que resulta útil para simular escenarios complejos de usuario.
+* El reporte de errores es más detallado el cual genera un grafo de los estados visitados en la ejecución al igual que indica con claridad el error que se genera.  
+* Permite tener un histórico de las ejecuciones realizadas. 
 
 ### **2.5 Desventajas**
 **Monkeys**
