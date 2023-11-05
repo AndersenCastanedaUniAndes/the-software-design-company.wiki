@@ -25,19 +25,23 @@ Ambientes de ejecución y características técnicas:
 
 
 ### **2.3 Resultados**
-**Monkeys**
+#### **Monkeys**
 
 |       Prueba         |                                                                                                                                                         Resultados                                                                                                                                                     |                   Estados               |
 |----------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------:|
-|      Monkey          | - Durante la ejecución y de acuerdo al log configurado, hubo muchos eventos inválidos o no completados, posiblemente debido al diseño y estado de la aplicación. - Los parámetros de configuración para la cantidad de eventos y seed determinan los flujos y la duración de exploración de la prueba.                 |     Pruebas ejecutadas exitosamente.    |
-|      Smart-monkey    | - Durante la ejecución y de acuerdo al log configurado, hubo muchos eventos inválidos o no completados, posiblemente debido al diseño y estado de la aplicación. - Distribuir los eventos de una forma u otra nos permite obtener una mayor interacción del monkey con el sistema y tener mayor cobertura de pruebas.  |     Pruebas ejecutadas exitosamente.    |
+|      Monkey          | Durante la ejecución y de acuerdo al log configurado, hubo muchos eventos inválidos o no completados, posiblemente debido al diseño y estado de la aplicación. | Pruebas ejecutadas exitosamente. |
+|| Los parámetros de configuración para la cantidad de eventos y seed determinan los flujos y la duración de exploración de la prueba.                 |     Pruebas ejecutadas exitosamente.    |
+|      Smart-monkey    | Durante la ejecución y de acuerdo al log configurado, hubo muchos eventos inválidos o no completados, posiblemente debido al diseño y estado de la aplicación. | Pruebas ejecutadas exitosamente. |
+|| Distribuir los eventos de una forma u otra nos permite obtener una mayor interacción del monkey con el sistema y tener mayor cobertura de pruebas.  |     Pruebas ejecutadas exitosamente.    |
 
 Durante la ejecución de los dos tipos de pruebas, se hicieron correcciones en el código fuente del “monkey” y de la aplicación bajo pruebas para poder generar resultados más significativos. **Sin embargo, estas situaciones podrían representar consumo de horas/hombres en tareas no contempladas en las estrategias de pruebas.**
 
-**Rippers**
-|       Prueba         |                                                                                                                                                         Resultados                                                                                                                                                     |                   Estados               |
-|----------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------:|
-|      Ripper          | - Durante la ejecución con 3 niveles de profundidad y la heurística configurada, el algoritmo logró identificar y explorar 49 nodos de navegación. - Durante la ejecución, la exploración se fue a otras páginas dado que Ghost tiene links internos hacia lo cual incremento el tiempo de exploración y el grafo de información generado.      |     Prueba ejecutadas exitosamente.    | |
+#### **Rippers**
+|       Prueba         |     Resultados       | Estados |
+|----------------------|:--------------------:|:---------------------------------------:|
+|      Ripper          | Durante la ejecución con 3 niveles de profundidad y la heurística configurada, el algoritmo logró identificar y explorar 49 nodos de navegación. | Prueba ejecutadas exitosamente. |
+| | Durante la ejecución, la exploración se fue a otras páginas dado que Ghost tiene links internos hacia lo cual incremento el tiempo de exploración y el grafo de información generado.      |     Prueba ejecutadas exitosamente.    |
+
 
 El uso de rippers puede generar resultados más significativos con menos falsos positivos en la exploración de aplicaciones en comparación con los "monkeys". La generación de los resultados generados combinado con una buena herramienta de visualización puede facilitar la interpretación de ellos así como la identificación y documentación de defectos ("bugs").
 
@@ -47,25 +51,25 @@ El uso de rippers puede generar resultados más significativos con menos falsos 
 Colocar videos
 
 ### **2.4 Ventajas**
-**Monkeys**
+#### **Monkeys**
 * La ejecución, uso y curva de aprendizaje es relativamente sencillo al estar soportado por Cypress.
 
 * La herramienta puede explorar diferentes secciones de la aplicación, lo que ayuda a descubrir casos extremos en partes que pueden haber sido omitidas fácilmente. 
 
-**Rippers**
+#### **Rippers**
 * Permite un control más detallado sobre el navegador, lo que resulta útil para simular escenarios complejos de usuario.
 * El reporte de errores es más detallado el cual genera un grafo de los estados visitados en la ejecución al igual que indica con claridad el error que se genera.  
 * Permite tener un histórico de las ejecuciones realizadas. 
 
 ### **2.5 Desventajas**
-**Monkeys**
+#### **Monkeys**
 * Dependiendo de la página donde se utiliza el monkey puede llegar a fallar por ciertas configuraciones como el tipo de scroll que maneje la página. 
 
 * Puede consumir recursos tecnológicos (por ejemplo, horas/maquinas en un proveedor de nube) y generar poco valor a los interesados si los parámetros de configuración prolongan el tiempo de ejecución de los “monkeys”. 
 
 * Pocos fiables y dependientes: pueden generar falsos positivos y ser altamente dependientes de un grupo de estados de los elementos UI de una aplicación, lo que significa que su código debe ser modificado constantemente. 
 
-**Rippers**
+#### **Rippers**
 * La herramienta puede requerir servidores potentes para ejecutar pruebas exploratorias a gran escala ya que el consumo de recursos a medida que va aumentando su tamaño es considerable. 
 * La ejecución toma más tiempo que con pruebas aleatorias por la construcción de memoria de eventos y el uso de la heurística. 
 * Si se realiza alguna configuración inadecuada, no se puede saber en qué momento de la ejecución fallo. 
