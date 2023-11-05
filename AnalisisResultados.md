@@ -79,3 +79,10 @@ https://jam.dev/c/85707f21-4bb2-49d5-98a7-14a416248412)
 * La herramienta puede requerir servidores potentes para ejecutar pruebas exploratorias a gran escala ya que el consumo de recursos a medida que va aumentando su tamaño es considerable. 
 * La ejecución toma más tiempo que con pruebas aleatorias por la construcción de memoria de eventos y el uso de la heurística. 
 * Si se realiza alguna configuración inadecuada, no se puede saber en qué momento de la ejecución fallo. 
+* Se requiere una buena configuración de la maquina a nivel de RAM para poder ejecutar las pruebas sin problemas lo cual puede generar incrementos en los presupuestos establecidos.
+
+### Errores encontrados 
+Los errores pueden ser encontrados en el sistema de reporte de incidencias.
+* https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/36
+* https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/37
+* https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/38
