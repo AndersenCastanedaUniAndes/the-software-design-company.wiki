@@ -1,8 +1,8 @@
 ## 1. Herramientas utilizadas 
 
-### **1.1. Monkey-cypress** 
+**1.1. Monkey-cypress** 
 
-### **1.2. RIPuppet**
+**1.2. RIPuppet**
 
 ## 2. Descripción de los resultados 
 
