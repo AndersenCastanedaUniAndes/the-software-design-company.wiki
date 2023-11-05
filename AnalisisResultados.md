@@ -17,15 +17,30 @@ Ambientes de ejecución y características técnicas:
 |      Monkey        |     Ghost                    |     ghost/#/dashboard  |
 |      Smart-monkey  |     Ghost                    |     ghost/#/dashboard  |
 
-### **2.2 Resultados**
+### **2.2 Pruebas de exploración sistemáticas tipo "Ripping"**
+
+|       Herramienta  |      Aplicación bajo prueba  |      Nodo Inicio      | Niveles de profundidad |
+|--------------------|----------------------------  |-----------------------|-----|
+|      RIPupet       |     Ghost                    |     ghost#/signin     |   3 |
+
+
+### **2.3 Resultados**
 **Monkeys**
 
 |       Prueba         |                                                                                                                                                         Resultados                                                                                                                                                     |                   Estados               |
 |----------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------:|
-|      Monkey          |     Durante la ejecución y de acuerdo al log configurado, hubo muchos eventos inválidos o no completados, posiblemente debido al diseño y estado de la aplicación. Los parámetros de configuración para la cantidad de eventos y seed determinan los flujos y la duración de exploración de la prueba.                 |     Pruebas ejecutadas exitosamente.    |
-|      Smart-monkey    |     Durante la ejecución y de acuerdo al log configurado, hubo muchos eventos inválidos o no completados, posiblemente debido al diseño y estado de la aplicación. Distribuir los eventos de una forma u otra nos permite obtener una mayor interacción del monkey con el sistema y tener mayor cobertura de pruebas.  |     Pruebas ejecutadas exitosamente.    |
+|      Monkey          | Durante la ejecución y de acuerdo al log configurado, hubo muchos eventos inválidos o no completados, posiblemente debido al diseño y estado de la aplicación. Los parámetros de configuración para la cantidad de eventos y seed determinan los flujos y la duración de exploración de la prueba.                 |     Pruebas ejecutadas exitosamente.    |
+|      Smart-monkey    | Durante la ejecución y de acuerdo al log configurado, hubo muchos eventos inválidos o no completados, posiblemente debido al diseño y estado de la aplicación. Distribuir los eventos de una forma u otra nos permite obtener una mayor interacción del monkey con el sistema y tener mayor cobertura de pruebas.  |     Pruebas ejecutadas exitosamente.    |
 
 Durante la ejecución de los dos tipos de pruebas, se hicieron correcciones en el código fuente del “monkey” y de la aplicación bajo pruebas para poder generar resultados más significativos. **Sin embargo, estas situaciones podrían representar consumo de horas/hombres en tareas no contempladas en las estrategias de pruebas.**
+
+**Rippers**
+|       Prueba         |                                                                                                                                                         Resultados                                                                                                                                                     |                   Estados               |
+|----------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------:|
+|      RIPutter          | Durante la ejecución con 3 niveles de profundidad y la heurística configurada, el algoritmo logró identificar y explorar 49 nodos de navegación.       |     Prueba ejecutadas exitosamente.    | |
+
+El uso de rippers puede generar resultados más significativos con menos falsos positivos en la exploración de aplicaciones en comparación con los "monkeys". La generación de los resultados generados combinado con una buena herramienta de visualización puede facilitar la interpretación de ellos así como la identificación y documentación de defectos ("bugs").
+
 
 ### **2.3 Evidencias**
 
@@ -47,6 +62,11 @@ Colocar videos
 
 
 ***
+
+
+
+
+
 
 
 ### **5.2 RIPuppet**
