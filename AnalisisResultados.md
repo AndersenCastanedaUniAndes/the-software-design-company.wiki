@@ -47,34 +47,21 @@ El uso de rippers puede generar resultados más significativos con menos falsos 
 Colocar videos
 
 ### **2.4 Ventajas**
-
+**Monkeys**
 * La ejecución, uso y curva de aprendizaje es relativamente sencillo al estar soportado por Cypress.
 
 * La herramienta puede explorar diferentes secciones de la aplicación, lo que ayuda a descubrir casos extremos en partes que pueden haber sido omitidas fácilmente. 
 
-### **2.5 Desventajas**
+**Rippers**
+* Permite un control más detallado sobre el navegador, lo que resulta útil para simular escenarios complejos de usuario. * 
 
+### **2.5 Desventajas**
+**Monkeys**
 * Dependiendo de la página donde se utiliza el monkey puede llegar a fallar por ciertas configuraciones como el tipo de scroll que maneje la página. 
 
 * Puede consumir recursos tecnológicos (por ejemplo, horas/maquinas en un proveedor de nube) y generar poco valor a los interesados si los parámetros de configuración prolongan el tiempo de ejecución de los “monkeys”. 
 
 * Pocos fiables y dependientes: pueden generar falsos positivos y ser altamente dependientes de un grupo de estados de los elementos UI de una aplicación, lo que significa que su código debe ser modificado constantemente. 
 
-
-***
-
-
-
-
-
-
-
-### **5.2 RIPuppet**
-
-### Pros: 
-
-* Permite un control más detallado sobre el navegador, lo que resulta útil para simular escenarios complejos de usuario. 
-
-### Contras: 
-
+**Rippers**
 * La herramienta puede requerir servidores potentes para ejecutar pruebas exploratorias a gran escala ya que el consumo de recursos a medida que va aumentando su tamaño es considerable. 
