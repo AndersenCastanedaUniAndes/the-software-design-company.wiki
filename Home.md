@@ -23,3 +23,5 @@
 
 ## Pruebas End-To-End
 [Listado de funcionalidades y escenarios de pruebas](Listado-de-funcionalidades)
+
+[Ventajas y desventajas de las herramientas de pruebas](Ventajas-y-desventajas-de-las-herramientas-de-pruebas)
