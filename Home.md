@@ -22,4 +22,4 @@
 [ Análisis de Resultados](AnalisisResultados)
 
 ## Pruebas End-To-End
-[Listado de funcionalidades](Listado-de-funcionalidades)
+[Listado de funcionalidades y escenarios de pruebas](Listado-de-funcionalidades)
