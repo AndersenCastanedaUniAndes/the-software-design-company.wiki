@@ -20,3 +20,6 @@
 ## Reporte ejecución pruebas aleatorias y sistemáticas
 
 [ Análisis de Resultados](AnalisisResultados)
+
+## Pruebas End-To-End
+[Listado de funcionalidades]()
