@@ -1,6 +1,6 @@
 # Funcionalidades
 
-### "Members" (Miembros en español)
+### "Members" (Miembros en español) - Juan Carlos De Jesús
 * Como usuario administrador quiero poder registrar un nuevo miembro para poder enviarles novedades.
 * Como usuario administrador quiero poder ser prevenido de crear miembros con datos inválidos (correo inválido) para poder tener datos confiables.
 * Como usuario administrador quiero poder ser prevenido de crear miembros con datos inválidos (correo vacío) para poder tener datos confiables.
