@@ -1,11 +1,12 @@
 ## Cypress
 ### Ventajas
-
-
+- El estilo para escribir las pruebas es muy intuitivo y fácil al estar basado en mocha, chai y javascript. La curva de aprendizaje es relativamente fácil si se tiene conocimiento en javascript puro.
+- Facilidad para integrar herramientas externas para generación y visualización de resultados.
+- Variedad de opciones para ejecución de pruebas.
+- GUI para visualización y ejecución de pruebas muy intuitivas.
 
 ### Desventajas
-
-
+- El uso del patrón GivenWhenThen puede generar grupo de pruebas anidadas largas.
 
 ## Kakren
 ### Ventajas
