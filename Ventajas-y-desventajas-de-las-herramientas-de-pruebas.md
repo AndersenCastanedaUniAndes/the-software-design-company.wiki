@@ -14,7 +14,7 @@
 
 
 ### Desventajas
-- Puede ser dificil desarrollar escenarios de pruebas complicados (con casos multiples tipos de casos de pruebas) debido a la poca documentación del mismo asi como de las diferentes herramientas que usan internamente (mocha, chai, webdriverio, cucumber, etc).
+- Puede ser dificil desarrollar escenarios de pruebas complicados (con multiples tipos de casos de pruebas) debido a la poca documentación del mismo asi como de las diferentes herramientas que usan internamente (mocha, chai, webdriverio, cucumber, etc).
 
 - Poca flexibilidad en la comunicación entre las plantillas semánticas de los pasos y sus correspondientes flujos lógicos (por ejemplo paso de parámetros muy básico)
 
