@@ -11,6 +11,11 @@
 ### "Posts" (Publicaciones en español)
 
 ### "Tags" (Etiquetas en español)
+* Como usuario administrador quiero poder crear un nuevo Tag para después editar su contenido.
+* Como usuario administrador quiero poder crear un nuevo Tag para después eliminarlo.
+* Como usuario administrador quiero poder crear un nuevo Tag con el campo de nombre vacío para que se muestre un aviso de advertencia por el campo vacío. 
+* Como usuario administrador quiero poder crear un nuevo Tag en la opción “internal tags” para después editarlo.
+* Como usuario administrador quiero poder crear un nuevo Tag para después eliminarlo.
 
 ### "Páginas " (Páginas en español)
 
