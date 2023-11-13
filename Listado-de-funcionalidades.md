@@ -9,6 +9,11 @@
  
 
 ### "Posts" (Publicaciones en español)
+* Como usuario administrador quiero agregar un draft post para después editar su contenido
+* Como usuario administrador quiero programar la publicación de un post para gestionar mejor el contenido 
+* Como usuario administrador quiero modificar un post ya publicado para después editar su contenido 
+* Como usuario administrador quiero previsualizar un post para saber cómo está quedando 
+* Como usuario administrador quiero ver las analíticas de un post publicado para saber cómo se ha comportado  
 
 ### "Tags" (Etiquetas en español)
 * Como usuario administrador quiero poder crear un nuevo Tag para después editar su contenido.
