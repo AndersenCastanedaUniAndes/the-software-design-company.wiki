@@ -39,5 +39,7 @@
 [Error en los componentes usados en el listado de las páginas](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/49)
 
 [Diferencias en el flujo para despublicar una página](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/50)
+
 [Diferencias en la edición de un post no existe el botón para editar un post](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/51)
 
+[Error al tratar de previsualizar un post en versión 4.48.9](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/52)
