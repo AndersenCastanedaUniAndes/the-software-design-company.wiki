@@ -25,3 +25,8 @@
 [Listado de funcionalidades y escenarios de pruebas](Listado-de-funcionalidades)
 
 [Ventajas y desventajas de las herramientas de pruebas](Ventajas-y-desventajas-de-las-herramientas-de-pruebas)
+
+## Pruebas de regresión visual 
+[Listado de funcionalidades y escenarios de pruebas](Listado-de-funcionalidades-vrt)
+
+[Ventajas y desventajas de las herramientas de de regresión visual](Ventajas-y-desventajas-de-las-herramientas-de-pruebas-vrt)
