@@ -21,7 +21,7 @@
 
 [ Análisis de Resultados](AnalisisResultados)
 
-## Pruebas DE regresión visual
+## Pruebas End-To-End
 [Listado de funcionalidades y escenarios de pruebas](Listado-de-funcionalidades)
 
-[Ventajas y desventajas de las herramientas de regresión visual](Ventajas-y-desventajas-de-las-herramientas-de-pruebas)
+[Ventajas y desventajas de las herramientas de pruebas](Ventajas-y-desventajas-de-las-herramientas-de-pruebas)
