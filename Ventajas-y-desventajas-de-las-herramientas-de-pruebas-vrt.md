@@ -6,6 +6,7 @@
 ### Desventajas
 - No posee una generación de reportes por lo cual se debe hacer un esfuerzo para generar reportes personalizados y utilizar de manera eficiente los resultados que comparte.
 - Si no se realiza una configuración adecuada puede generar problemas en los resultados al momento de comparar las imágenes de pruebas con las imágenes de referencia.
+- Se enfoca principalmente en la comparación de imágenes y no ofrece funcionalidades para pruebas más amplias.
 
 ## BackstopJS
 ### Ventajas
