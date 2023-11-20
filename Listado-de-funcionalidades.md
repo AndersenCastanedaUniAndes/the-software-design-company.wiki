@@ -24,3 +24,9 @@
 
 ### "Páginas " (Páginas en español)
 
+* Como usuario administrador quiero crear una página nueva para después editar su contenido
+* Como usuario administrador quiero agregar un tag a una página para que pueda filtrarse en la búsqueda por tags
+* Como usuario administrador quiero dejar de publicar una página para no mostrar más su contenido
+* Como usuario administrador quiero ver el preview de una página para observar la apariencia y presentación de su contenido
+* Como usuario administrador quiero eliminar una página para no tenerla más en mi lista de páginas
+
