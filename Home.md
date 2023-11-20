@@ -30,3 +30,13 @@
 [Listado de funcionalidades y escenarios de pruebas](Listado-de-funcionalidades-vrt)
 
 [Ventajas y desventajas de las herramientas de de regresión visual](Ventajas-y-desventajas-de-las-herramientas-de-pruebas-vrt)
+
+### Reporte de Bugs
+[Diferencias en la pantalla de login entre versiones de ghost 4.48.9 y 5.69.0](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/47)
+
+[Diferencias en la manera que se informa la usuario que un correo ya existen cuando ose desea crear un miembro](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/48)
+
+[Error en los componentes usados en el listado de las páginas](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/49)
+
+[Diferencias en el flujo para despublicar una página](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/50)
+
