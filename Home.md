@@ -43,3 +43,6 @@
 [Diferencias en la edición de un post no existe el botón para editar un post](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/51)
 
 [Error al tratar de previsualizar un post en versión 4.48.9](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/52)
+
+## Video presentacion
+[Video sobre resultados obtenidos en VRT](https://drive.google.com/file/d/1yd7otQnyAVXr2Lq8GnOW5Ch8SA4Lc5Cg/view?usp=sharing)
