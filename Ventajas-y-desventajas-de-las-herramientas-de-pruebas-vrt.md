@@ -14,4 +14,5 @@
 
 ### Desventajas
 - Se requiere hacer demasiados pasos para poder comparar solo imágenes ya que la herramienta se encarga de correr las pruebas automáticamente y tomar los screenshots de referencia.
+- Al ser una herramienta más completa y generar reportes automáticamente, puede requerir más recursos computacionales y de almacenamiento para ejecutar pruebas.
 
