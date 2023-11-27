@@ -60,3 +60,5 @@
 [Usar nombres largos en un member hace que los botones de los actions no se renderizen en la pantalla](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues)
 
 [Es posible usar caracteres especiales en un post y publicarlo](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/58)
+
+[Crear tags con emoticonos y agregarle a un post el tag con emoticonos](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/59)
