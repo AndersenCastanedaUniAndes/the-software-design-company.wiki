@@ -52,3 +52,4 @@
 [Usar emojis en títulos de páginas](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/53)
 [Usar caracteres especiales en títulos de páginas](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/56)
 [Títulos largos en un post hacen que los botones de los actions no se renderizen en la pantalla](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/55)
+[Usar emojis en el título de un post](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/57)
