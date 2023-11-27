@@ -1,0 +1,8 @@
+# Datos a-priori
+Para esta estrategia se uso los Scenarios Outlines ofrecida por Kraken-Cucumber, esto permite crear tablas con datos ya definidos y permite ejecutar dicho escenario dependiendo la información proporcionada. para mas información revise https://cucumber.io/docs/gherkin/reference/#scenario-outline
+Puede encontrar los features realizados en [a-priori](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/tree/main/Entrega-semana-7/kraken/a_priori)
+# Datos (pseudo) aleatorio dinámico
+Para esta estrategia se uso el servicio proporcionado por mockaroo https://www.mockaroo.com/. se implemento un mock API que retorna la información requerida para ejecutar las pruebas, este API es consumido por los escenarios en kraken mediante axios. esto genera una variable global llamada response. dicha variable global es accedida por cada paso para llenar la información requerida en cada prueba. Puede encontrar los features realizados en  [pseudo_aleatorio_dinamico](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/tree/main/Entrega-semana-7/kraken/pseudo_aleatorio_dinamico)
+
+# Datos aleatorio
+Para esta estrategia se uso la librería faker que es extendida directamente por kraken [use fake strings in tests](https://github.com/TheSoftwareDesignLab/Kraken#use-fake-strings-in-tests) que genera datos en runtime. Puede encotnrar los features realizados en [aleatorio](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/tree/main/Entrega-semana-7/kraken/aleatorio)
