@@ -64,3 +64,5 @@
 [Crear tags con emoticonos y agregarle a un post el tag con emoticonos](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/59)
 
 [Crear múltiples tags con el mismo nombre](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/60)
+
+[Crear un miembro con nombre de emoticones](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/62)
