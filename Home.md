@@ -46,3 +46,6 @@
 
 ## Video presentacion
 [Video sobre resultados obtenidos en VRT](https://drive.google.com/file/d/1yd7otQnyAVXr2Lq8GnOW5Ch8SA4Lc5Cg/view?usp=sharing)
+
+# Entrega Semana 7
+## Reporte de Bugs
