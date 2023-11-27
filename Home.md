@@ -48,6 +48,11 @@
 [Video sobre resultados obtenidos en VRT](https://drive.google.com/file/d/1yd7otQnyAVXr2Lq8GnOW5Ch8SA4Lc5Cg/view?usp=sharing)
 
 # Entrega Semana 7
+
+## Descripción de estrategias usadas
+[Descripción de las estrategias usadas y cómo se integran estas estrategias en los escenarios de pruebas](estrategia-de-datos)
+
+
 ## Reporte de Bugs
 [Usar emojis en títulos de páginas](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/53)
 
