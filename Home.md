@@ -50,3 +50,4 @@
 # Entrega Semana 7
 ## Reporte de Bugs
 [Usar emojis en títulos de páginas](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/53)
+[Usar caracteres especiales en títulos de páginas](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/56)
