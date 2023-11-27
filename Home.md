@@ -62,3 +62,5 @@
 [Es posible usar caracteres especiales en un post y publicarlo](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/58)
 
 [Crear tags con emoticonos y agregarle a un post el tag con emoticonos](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/59)
+
+[Crear múltiples tags con el mismo nombre](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/60)
