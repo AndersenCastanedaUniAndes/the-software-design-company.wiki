@@ -66,3 +66,5 @@
 [Crear múltiples tags con el mismo nombre](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/60)
 
 [Crear un miembro con nombre de emoticones](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/62)
+
+[La informacion de tabla de los miembros no es visible si el nombre del miembro es muy largo (190 caracteres)](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/63)
