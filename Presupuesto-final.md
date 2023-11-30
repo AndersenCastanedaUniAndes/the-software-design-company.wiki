@@ -96,6 +96,7 @@ El equipo de pruebas cuenta con su propio equipo de cómputo personal para el de
 ### Recursos Económicos para la contratación de servicios/personal
 Basado en la información provista por Glassdoor, se estima los costos por hora de los profesionales de la siguiente manera:
 
+<img width="494" alt="image" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142367201/b6f5fd41-05a3-4103-bf61-25de6c297de0">
 
 
 |  Descripción                       | Costo por hora  | Costo por 50 horas   |
@@ -106,14 +107,6 @@ Basado en la información provista por Glassdoor, se estima los costos por hora 
 |  Ingeniero automatizador Senior    | 86.080 COP      |1’377.280  COP        |
 |  **Total**                         | 344.320  COP    | **5’509.120  COP**   |
 
-Servicio / curso de capacitación para la calidad de software se describe de la siguiente manera:
-[Curso](https://www.udemy.com/course/calidad-de-software/)
-
-- 3.5 Horas por persona
-- Plataforma: Udemy 
-- Precio del curso: 49.900COP
-
-<img width="863" alt="Captura de pantalla 2023-10-29 a la(s) 13 45 34" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142438341/3d9b98db-ec2f-407f-8958-76832d7e49ab">
 
 ## TNT (Técnicas, Niveles y Tipos) de pruebas
 
