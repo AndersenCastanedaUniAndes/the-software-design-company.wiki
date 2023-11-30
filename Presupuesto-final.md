@@ -201,7 +201,7 @@ Reporte de incidencias encontradas en las pruebas de regresión visual.
 [Planeación CAMBIAR]()
 
 ### Iteración #7
-Pruebas e2e con estrategias de validación de datos (Generación aleatoria, a-priori) sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
+Pruebas E2E con estrategias de validación de datos (Generación aleatoria, a-priori) sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
 
 - Crear un nuevo tag 
 - Editar un post existente 
@@ -211,7 +211,7 @@ Reporte de incidencias encontradas con la generación de datos aplicada a las pr
 [Planeación CAMBIAR]()
 
 ### Iteración #8
-Pruebas e2e con estrategias de validación de datos (A-priori, Pseudoaleatoria) sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
+Pruebas E2E con estrategias de validación de datos (A-priori, Pseudoaleatoria) sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
 
 - Filtrar posts 
 - Crear una nueva página 
