@@ -35,6 +35,8 @@ Ghost es una aplicación poderosa para que los editores profesionales creen, com
 - Editar / modificar un post existente
 - Personalizar diseño y marca
 - Personalizar página de inicio
+- Editar información de perfil de usuario (Password, info básica) 
+- Búsqueda en aplicación
 
 ### Diagrama de Arquitectura
 Ghost es una aplicación web moderna y desacoplada con una arquitectura sensata basada en servicios.
