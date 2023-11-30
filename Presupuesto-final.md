@@ -75,7 +75,7 @@ Hay cinco roles diferentes de usuario del personal dentro de Ghost:
 # Contexto de la estrategia de pruebas
 ## Objetivos
 ### Objetivo general
-Generar banco de conocimiento y bitácora de defectos funcionales de las nuevas versiones del producto a través de pruebas unitarias en desarrollo con integración continua y pruebas exploratorias manuales sobre despliegues continuo de versiones.
+Incrementar el banco de conocimiento y bitácora de defectos funcionales de las nuevas versiones del producto a través de pruebas automatizadas en desarrollo con integración continua y pruebas exploratorias manuales sobre despliegues continuo de versiones.
 
 ### Objetivos específicos
 - Garantizar características funcionales y no funcionales de unidades aisladas de software.
@@ -101,11 +101,11 @@ Basado en la información provista por Glassdoor, se estima los costos por hora 
 
 |  Descripción                       | Costo por hora  | Costo por 50 horas   |
 |------------------------------------|---------------- |----------------------|
-|  Ingeniero automatizador Senior    | 86.080 COP      |1’377.280  COP        |
-|  Ingeniero automatizador Senior    | 86.080 COP      |1’377.280  COP        |
-|  Ingeniero automatizador Senior    | 86.080 COP      |1’377.280  COP        |
-|  Ingeniero automatizador Senior    | 86.080 COP      |1’377.280  COP        |
-|  **Total**                         | 344.320  COP    | **5’509.120  COP**   |
+|  Ingeniero automatizador Senior    | 86.080 COP      |5’509.120  COP        |
+|  Ingeniero automatizador Senior    | 86.080 COP      |5’509.120  COP        |
+|  Ingeniero automatizador Senior    | 86.080 COP      |5’509.120  COP        |
+|  Ingeniero automatizador Senior    | 86.080 COP      |5’509.120  COP        |
+|  **Total**                         | 344.320 COP     | **22’036.480  COP**  |
 
 
 ## TNT (Técnicas, Niveles y Tipos) de pruebas
@@ -113,91 +113,110 @@ Basado en la información provista por Glassdoor, se estima los costos por hora 
 | Nivel | Tipo | Técnica | Objetivo |
 |-------|------|---------|----------|
 | Sistema | Funcionales | Manual | Validar el correcto funcionamiento de la aplicación. |
-| Sistema | Caja negra | Manual | Validar el correcto funcionamiento de la aplicación. |
-| Sistema | Positivo y negativo | Manual | Garantizar todas las respuestas funcionales positivas y negativas del producto. |
-| Sistema | Caja negra  | Automáticas | Monkeys: Encontrar casos extremos en los flujos de la aplicación.                  |  
-| Sistema | Caja negra  | Automáticas | Ripper: Encontrar y dejar en evidencia flujos alternativos de la aplicación. Aumento de la cobertura  de pruebas.       |  
+| Sistema | Caja negra | Manual | Garantizar todas las respuestas funcionales positivas y negativas del producto.  |
+| Sistema | Positivo y negativo | Automatizadas| Encontrar defectos o “bugs” debido al despliegue de nuevas versiones de la aplicación.  |
+| Sistema | Caja negra  | Automatizadas | Aumento de la cobertura de pruebas.                  |  
+| Sistema | Caja negra  | Automáticas | Encontrar y dejar en evidencia flujos alternativos y casos extremos en los flujos de la aplicación.  |  
+
 
 ## Distribución de Esfuerzo
-* Se propone distribuir el esfuerzo en 30% pruebas manuales y 70% en pruebas automatizadas y en pruebas automáticas en combinación con herramientas de integración y despliegue continuo. Esto con el fin de seguir los conceptos de la pirámide de automatización.
+* Se propone distribuir el esfuerzo en 50% pruebas manuales y 50% en pruebas automatizadas en combinación con herramientas de integración y despliegue continuo con enfoque en método de pruebas continuas. Se propone el uso de pruebas automatizadas de integración y de sistemas (e2e, de reconocimiento, de regresión visual y técnicas de generación de datos.). Cada sub ítem de cada iteración tiene una intensidad de 2horas/persona. 
 
-<img width="395" alt="image" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142267769/5e14ef3e-d3ff-4366-81ef-3c87b64b3555">
-
-* Se recomienda enfoque en método de pruebas continuas. 
-
-* Para cada profesional de QA se sugiere la siguiente distribución en horas por día:
-
-| Actividad | Horas |
-|---------------------------------|--------|
-| Pruebas exploratorias manuales  | 2 |
-| Configuración y ejecución de pruebas automáticas. Monkeys y Rippers | 3 |
-| Documentación de evidencias y resultados | 2 |
-
-* Con respecto a la distribución de horas/máquina, cada ingeniero tiene hasta 5 horas diarias por iteración para el uso de las maquinas en pruebas exploratorias manuales.
-
-* Con respecto a la distribución de horas/máquina, las pruebas automáticas podrán usar hasta 5 horas diarias por iteración de la quota total del tiempo disponible.
-
-### Distribución en formato excel.
-<img width="1155" alt="Captura de Pantalla 2023-11-03 a la(s) 8 54 25 p m" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142068448/ff546948-9c2e-47c7-94a4-88ee98c82f2b">
+* Con respecto a la distribución de horas/máquina, cada ingeniero tiene hasta 10 horas diarias por iteración para el uso de las mismas. 
+ 
+* Las estrategias de prueba usarán diferentes fuentes de datos para manejar los diferentes casos de éxito y falla para satisfacer las pruebas de aceptación, entre las fuentes de datos se usarán sistemas de generación de datos aleatorios y tablas de datos.
 
 ### Distribución en formato Gantt o Roadmap.
-**Tener en cuenta que la pestaña del tipo de vista en github debe estar en ROADMAP**
+** (SE DEBE MODIFICAR) Tener en cuenta que la pestaña del tipo de vista en github debe estar en ROADMAP**
 https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1
 
 ### Distribución en texto 
 
 ### Iteración #1
-Capacitación personal en pruebas para calidad de software:
+Pruebas exploratorias manuales y automatización de pruebas de extremo a extremo sobre las siguientes funcionalidades: 
 
-- Duración: 3.5 horas
-- Plataforma: Udemy
+- Filtro de miembros  
 
-Configuración de herramientas para el agilismo. 
+- Personalizar diseño y marca 
 
-Pruebas exploratorias manuales y automatizadas sobre las siguientes funcionalidades:
+- Editar información de perfil de usuario 
 
-- Inicio de sesión
-- Recuperación de contraseña
-- Registrarse
-- Ver perfil de usuario
-- Editar perfil de usuario
+- Filtro de posts y búsqueda global
 
-[Planeación](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+1)
+Reporte de incidencias encontrado en las pruebas exploratorias.
 
+[Planeación (CAMBIAR)](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+1)
+
+
+**_Desde la semana 2 se procede a realizar pruebas de la aplicación Ghost para una vista en versión móvil._**
 
 ### Iteración #2
-Pruebas exploratorias manuales y automatizadas sobre las siguientes funcionalidades:
+Pruebas de reconocimiento (Pruebas de exploración sistemática usando Rippers con un nivel de profundidad de 10 niveles) sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
 
-- Crear un nuevo miembro
-- Editar miembro existente
+- Crear un nuevo miembro 
+- Editar miembro existente 
 - Listar y filtrar miembros
-- Crear nuevo post
-- Editar un post existente
-- Modificar un post existente
 
-[Planeación](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+2)
+Reporte de incidencias encontrado en las pruebas de reconocimiento
+
+[Planeación CAMBIAR](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+2)
 
 ### Iteración #3
-Pruebas exploratorias manuales y automatizadas sobre las siguientes funcionalidades: 
+Pruebas de reconocimiento (Pruebas aleatorias usando Monkeys con semilla de generación diferente a la usada para la versión de escritorio) sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
 
-- Programar publicación de posts
-- Modificar posts publicados
-- Listar posts
-- Filtrar posts
-- Crear una nueva página
-- Editar una página existente
+- Crear nuevo post 
+- Editar un post existente 
+- Modificar un post existente 
 
-[Planeación](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+3)
+Reporte de incidencias encontradas en las pruebas de reconocimiento. 
+
+[Planeación CAMBIAR](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+3)
 
 ### Iteración #4
-Pruebas exploratorias manuales y automatizadas sobre las siguientes 	funcionalidades:
+Pruebas E2E sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
 
-- Navegación de página
-- Visualizar tablero de métricas
-- Explorar contenido
-- Crear un nuevo tag
-- Editar un post existente
-- Personalizar diseño y marca
-- Personalizar página de inicio
+- Programar publicación de posts 
+- Modificar posts publicados 
+- Listar posts
 
-[Planeación](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+4)
+[Planeación CAMBIAR](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+4)
+
+### Iteración #5
+Pruebas E2E sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
+
+- Personalizar diseño y marca 
+- Personalizar página de inicio 
+
+[Planeación CAMBIAR]()
+
+### Iteración #6
+Se realizan pruebas de regresión visual. Se debe hacer comparativa con la versión de Ghost 4.48.9 utilizando la herramienta BackstopJS sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
+
+- Navegación de página 
+- Visualizar tablero de métricas 
+- Explorar contenido 
+
+Reporte de incidencias encontradas en las pruebas de regresión visual. 
+
+[Planeación CAMBIAR]()
+
+### Iteración #7
+Pruebas e2e con estrategias de validación de datos (Generación aleatoria, a-priori) sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
+
+- Crear un nuevo tag 
+- Editar un post existente 
+
+Reporte de incidencias encontradas con la generación de datos aplicada a las pruebas realizadas a las funcionalidades. 
+
+[Planeación CAMBIAR]()
+
+### Iteración #8
+Pruebas e2e con estrategias de validación de datos (A-priori, Pseudoaleatoria) sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
+
+- Filtrar posts 
+- Crear una nueva página 
+- Editar una página existente 
+
+Reporte de incidencias encontradas con la generación de datos aplicada a las pruebas realizadas a las funcionalidades. 
+
+[Planeación CAMBIAR]()
