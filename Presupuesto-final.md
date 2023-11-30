@@ -91,9 +91,7 @@ Generar banco de conocimiento y bitácora de defectos funcionales de las nuevas 
 El equipo de pruebas estará conformado por cuatro ingenieros automatizadores senior con experiencia previa en pruebas manuales y pruebas automatizadas, cada ingeniero dedicará 64 horas para el proceso de pruebas.
 
 ### Recursos Computacionales
-El equipo de pruebas cuenta con 200 horas máquina, distribuidas en 3 máquinas m6idn.4xlarge que cuenta con 16 núcleos, 64 GB de memoria RAM, un disco SSD de 950 GB y un ancho de banda de 50000Mbs con un costo de $1.273 USD la hora, para un total de $255 USD (1’072.000COP) en recursos computacionales usando Amazon EC2 ([Amazon m6i server instances](https://aws.amazon.com/ec2/instance-types/m6i/)).
-
-<img width="1134" alt="Captura de pantalla 2023-10-29 a la(s) 13 40 34" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142438341/2a73faee-be95-46c7-b7a5-07f59a29f308">
+El equipo de pruebas cuenta con su propio equipo de cómputo personal para el desarrollo de la estrategia de pruebas.
 
 ### Recursos Económicos para la contratación de servicios/personal
 Basado en la información provista por Computrabajo, se estima los costos por hora de los profesionales de la siguiente manera:
