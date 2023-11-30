@@ -94,18 +94,17 @@ El equipo de pruebas estará conformado por cuatro ingenieros automatizadores se
 El equipo de pruebas cuenta con su propio equipo de cómputo personal para el desarrollo de la estrategia de pruebas.
 
 ### Recursos Económicos para la contratación de servicios/personal
-Basado en la información provista por Computrabajo, se estima los costos por hora de los profesionales de la siguiente manera:
-
-<img width="375" alt="Captura de Pantalla 2023-11-03 a la(s) 8 41 05 p m" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142068448/5acf057e-dfd7-4b24-8ceb-7bf5db0bb221">
+Basado en la información provista por Glassdoor, se estima los costos por hora de los profesionales de la siguiente manera:
 
 
 
 |  Descripción                       | Costo por hora  | Costo por 50 horas   |
 |------------------------------------|---------------- |----------------------|
-|  Automatizador junior              | 12.380 COP      |619.000 COP           |
-|  Automatizador junior              | 12.380 COP      |619.000 COP           |
-|  Automatizador junior              | 12.380 COP      |619.000 COP           |
-|  **Total**                         | 37.140 COP      | **1.857.000 COP**    |
+|  Ingeniero automatizador Senior    | 86.080 COP      |1’377.280  COP        |
+|  Ingeniero automatizador Senior    | 86.080 COP      |1’377.280  COP        |
+|  Ingeniero automatizador Senior    | 86.080 COP      |1’377.280  COP        |
+|  Ingeniero automatizador Senior    | 86.080 COP      |1’377.280  COP        |
+|  **Total**                         | 344.320  COP    | **5’509.120  COP**   |
 
 Servicio / curso de capacitación para la calidad de software se describe de la siguiente manera:
 [Curso](https://www.udemy.com/course/calidad-de-software/)
