@@ -73,3 +73,9 @@
 [Crear un miembro con nombre de emoticones](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/62)
 
 [La informacion de tabla de los miembros no es visible si el nombre del miembro es muy largo (190 caracteres)](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/issues/63)
+
+
+# Entrega Semana 8
+
+## Estrategias de Pruebas
+[ Presupuesto final ](Presupuesto-final)
