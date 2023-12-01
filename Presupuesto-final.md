@@ -141,9 +141,11 @@ Pruebas exploratorias manuales y automatización de pruebas de extremo a extremo
 
 - Editar información de perfil de usuario 
 
-- Filtro de posts y búsqueda global
+Escenarios de validación de datos a-priori y automatización de pruebas de extremo a extremo sobre las siguientes funcionalidades: 
 
-Reporte de incidencias encontrado en las pruebas exploratorias.
+- Filtro de posts
+
+Reporte de incidencias encontrado en las pruebas exploratorias y Escenarios de validación de datos a-priori.
 
 [Planeación (CAMBIAR)](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+1)
 
