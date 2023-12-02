@@ -79,3 +79,6 @@
 
 ## Estrategias de Pruebas
 [ Presupuesto final ](Presupuesto-final)
+
+## Pros y contras de herramientas 
+[ Pros y contras ](pros-contras-final)
