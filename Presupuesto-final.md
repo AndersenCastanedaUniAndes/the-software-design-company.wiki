@@ -133,7 +133,7 @@ https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1
 ### Distribución en texto 
 
 ### Iteración #1
-Pruebas exploratorias manuales y automatización de pruebas de extremo a extremo sobre las siguientes funcionalidades: 
+Automatización de pruebas de extremo a extremo utilizando estrategia de datos a priori para generación de datos sobre las siguientes funcionalidades: 
 
 - Filtro de miembros  
 
@@ -141,11 +141,9 @@ Pruebas exploratorias manuales y automatización de pruebas de extremo a extremo
 
 - Editar información de perfil de usuario 
 
-Escenarios de validación de datos a-priori y automatización de pruebas de extremo a extremo sobre las siguientes funcionalidades: 
-
 - Filtro de posts
 
-Reporte de incidencias encontrado en las pruebas exploratorias y Escenarios de validación de datos a-priori.
+Reporte de incidencias encontrado en las pruebas extremo a extremo y escenarios de validación de datos a-priori.
 
 [Planeación (CAMBIAR)](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+1)
 
@@ -164,7 +162,7 @@ Reporte de incidencias encontrado en las pruebas de reconocimiento
 [Planeación CAMBIAR](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+2)
 
 ### Iteración #3
-Pruebas de reconocimiento (Pruebas aleatorias usando Monkeys con semilla de generación diferente a la usada para la versión de escritorio) sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
+Pruebas de reconocimiento (Pruebas aleatorias usando Monkeys con semilla de generación diferente a la usada para la versión de escritorio y Rippers para exploración del sistema) sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
 
 - Crear nuevo post 
 - Editar un post existente 
