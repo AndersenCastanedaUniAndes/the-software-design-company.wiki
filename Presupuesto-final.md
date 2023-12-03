@@ -151,7 +151,7 @@ Reporte de incidencias encontrado en las pruebas extremo a extremo y escenarios 
 **_Desde la semana 2 se procede a realizar pruebas de la aplicación Ghost para una vista en versión móvil._**
 
 ### Iteración #2
-Pruebas de reconocimiento (Pruebas de exploración sistemática usando Rippers con un nivel de profundidad de 10 niveles) sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
+Pruebas exploratorias manuales sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
 
 - Crear un nuevo miembro 
 - Editar miembro existente 
@@ -162,7 +162,7 @@ Reporte de incidencias encontrado en las pruebas de reconocimiento
 [Planeación CAMBIAR](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+2)
 
 ### Iteración #3
-Pruebas de reconocimiento (Pruebas aleatorias usando Monkeys con semilla de generación diferente a la usada para la versión de escritorio y Rippers para exploración del sistema) sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
+Pruebas de reconocimiento (Pruebas aleatorias usando Monkeys con semilla de generación diferente a la usada para la versión de escritorio y exploración sistemática utilizando Rippers con un nivel de profundidad de 10 niveles) sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
 
 - Crear nuevo post 
 - Editar un post existente 
