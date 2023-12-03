@@ -133,7 +133,7 @@ https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1
 ### Distribución en texto 
 
 ### Iteración #1
-Automatización de pruebas de extremo a extremo utilizando estrategia de datos a priori para generación de datos sobre las siguientes funcionalidades: 
+Automatización de pruebas de extremo a extremo utilizando estrategia de datos a priori y pseudoaleatoria para generación de datos sobre las siguientes funcionalidades: 
 
 - Filtro de miembros  
 
