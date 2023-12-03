@@ -18,6 +18,8 @@
 
 # Playwright
 ## Pros
-
+- Lenguaje altamente compatible y escrito en javascript.
+- API par la captura de imagenes, haciendolo ideal para pruebas de regresión visual.
 ## Contras
+- Puede ser temperalmental y/o arrojar flaky tests en cierto tipo de aplicaciones.
 
