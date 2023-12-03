@@ -127,7 +127,6 @@ Basado en la información provista por Glassdoor, se estima los costos por hora 
 * Las estrategias de prueba usarán diferentes fuentes de datos para manejar los diferentes casos de éxito y falla para satisfacer las pruebas de aceptación, entre las fuentes de datos se usarán sistemas de generación de datos aleatorios y tablas de datos.
 
 ### Distribución en formato Gantt o Roadmap.
-** (SE DEBE MODIFICAR) Tener en cuenta que la pestaña del tipo de vista en github debe estar en ROADMAP**
 https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1
 
 ### Distribución en texto 
@@ -145,8 +144,6 @@ Automatización de pruebas de extremo a extremo utilizando estrategia de datos a
 
 Reporte de incidencias encontrado en las pruebas extremo a extremo y escenarios de validación de datos a-priori.
 
-[Planeación (CAMBIAR)](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+1)
-
 
 **_Desde la semana 2 se procede a realizar pruebas de la aplicación Ghost para una vista en versión móvil._**
 
@@ -159,7 +156,6 @@ Pruebas exploratorias manuales sobre las siguientes funcionalidades en la versi�
 
 Reporte de incidencias encontrado en las pruebas de reconocimiento
 
-[Planeación CAMBIAR](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+2)
 
 ### Iteración #3
 Pruebas de reconocimiento (Pruebas aleatorias usando Monkeys con semilla de generación diferente a la usada para la versión de escritorio y exploración sistemática utilizando Rippers con un nivel de profundidad de 10 niveles) sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
@@ -170,7 +166,6 @@ Pruebas de reconocimiento (Pruebas aleatorias usando Monkeys con semilla de gene
 
 Reporte de incidencias encontradas en las pruebas de reconocimiento. 
 
-[Planeación CAMBIAR](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+3)
 
 ### Iteración #4
 Pruebas E2E usando playwright sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
@@ -179,7 +174,6 @@ Pruebas E2E usando playwright sobre las siguientes funcionalidades en la versió
 - Modificar posts publicados 
 - Listar posts
 
-[Planeación CAMBIAR](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+4)
 
 ### Iteración #5
 Pruebas E2E usando playwright sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
@@ -187,7 +181,6 @@ Pruebas E2E usando playwright sobre las siguientes funcionalidades en la versió
 - Personalizar diseño y marca 
 - Personalizar página de inicio 
 
-[Planeación CAMBIAR]()
 
 ### Iteración #6
 Se realizan pruebas de regresión visual. Se debe hacer comparativa con la versión de Ghost 4.48.9 utilizando la herramienta BackstopJS sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
@@ -198,7 +191,6 @@ Se realizan pruebas de regresión visual. Se debe hacer comparativa con la versi
 
 Reporte de incidencias encontradas en las pruebas de regresión visual. 
 
-[Planeación CAMBIAR]()
 
 ### Iteración #7
 Pruebas E2E usando Kraken con estrategias de validación de datos (Generación aleatoria, a-priori) sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
@@ -208,7 +200,6 @@ Pruebas E2E usando Kraken con estrategias de validación de datos (Generación a
 
 Reporte de incidencias encontradas con la generación de datos aplicada a las pruebas realizadas a las funcionalidades. 
 
-[Planeación CAMBIAR]()
 
 ### Iteración #8
 Pruebas E2E usando kraken con estrategias de validación de datos (A-priori, Pseudoaleatoria) sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
@@ -218,5 +209,3 @@ Pruebas E2E usando kraken con estrategias de validación de datos (A-priori, Pse
 - Editar una página existente 
 
 Reporte de incidencias encontradas con la generación de datos aplicada a las pruebas realizadas a las funcionalidades. 
-
-[Planeación CAMBIAR]()
