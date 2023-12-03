@@ -82,3 +82,6 @@
 
 ## Pros y contras de herramientas 
 [ Pros y contras ](pros-contras-final)
+
+## Reporte de bugs 
+[ Pros y contras ](pros-contras-final)
