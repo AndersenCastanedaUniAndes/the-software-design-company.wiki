@@ -41,7 +41,7 @@ Ghost es una aplicación poderosa para que los editores profesionales creen, com
 ### Diagrama de Arquitectura
 Ghost es una aplicación web moderna y desacoplada con una arquitectura sensata basada en servicios.
 
-<img width="750" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142438341/9ccf61a3-231f-4ae9-84dc-87239497972e">
+![image](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142267769/f7f3a0d3-6a4f-4a58-9c5a-21e4384cf838)
 
 ### Front-end
 - Una API JSON Core robusto
@@ -62,7 +62,7 @@ Hay cinco roles diferentes de usuario del personal dentro de Ghost:
 - Dueño (Owners): Un administrador que no se puede eliminar y tiene acceso a los detalles de facturación
 - También se espera que pueda haber integraciones con otros componentes como ERP entre otros
 
-<img width="750" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142438341/c105b48c-858b-4183-bbb3-cb0deb493683">
+![image](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142267769/80880473-e838-45b9-b5f8-35f5fa4f7884)
 
 ### Modelo de Datos
 [Modelo de dominio](ModeloDominio)
@@ -96,7 +96,7 @@ El equipo de pruebas cuenta con su propio equipo de cómputo personal para el de
 ### Recursos Económicos para la contratación de servicios/personal
 Basado en la información provista por Glassdoor, se estima los costos por hora de los profesionales de la siguiente manera:
 
-<img width="494" alt="image" src="https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142367201/b6f5fd41-05a3-4103-bf61-25de6c297de0">
+![image](https://github.com/AndersenCastanedaUniAndes/the-software-design-company/assets/142267769/4ef6ce09-07d4-45ef-83f5-007a78629be6)
 
 
 |  Descripción                       | Costo por hora  | Costo por 50 horas   |
