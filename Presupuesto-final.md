@@ -173,7 +173,7 @@ Reporte de incidencias encontradas en las pruebas de reconocimiento.
 [Planeación CAMBIAR](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+3)
 
 ### Iteración #4
-Pruebas E2E sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
+Pruebas E2E usando playwright sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
 
 - Programar publicación de posts 
 - Modificar posts publicados 
@@ -182,7 +182,7 @@ Pruebas E2E sobre las siguientes funcionalidades en la versión móvil de la apl
 [Planeación CAMBIAR](https://github.com/users/AndersenCastanedaUniAndes/projects/2/views/1?sliceBy%5BcolumnId%5D=62987549&sliceBy%5Bvalue%5D=Iteraci%C3%B3n+4)
 
 ### Iteración #5
-Pruebas E2E sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
+Pruebas E2E usando playwright sobre las siguientes funcionalidades en la versión móvil de la aplicación: 
 
 - Personalizar diseño y marca 
 - Personalizar página de inicio 
