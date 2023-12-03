@@ -168,7 +168,7 @@ Pruebas de reconocimiento (Pruebas aleatorias usando Monkeys con semilla de gene
 
 - Crear nuevo post 
 - Editar un post existente 
-- Modificar un post existente 
+- Búsqueda en aplicación 
 
 Reporte de incidencias encontradas en las pruebas de reconocimiento. 
 
