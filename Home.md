@@ -77,6 +77,9 @@
 
 # Entrega Semana 8
 
+# Video Presentación Final
+[Link al video](https://drive.google.com/file/d/13VxR0fA3C2gaeFuDCmYdHjEoUUin-be7/view?usp=sharing)
+
 ## Estrategias de Pruebas
 [ Presupuesto final ](Presupuesto-final)
 
