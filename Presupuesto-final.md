@@ -1,5 +1,4 @@
 # Estrategia de Pruebas Presupuesto Final
-## [Vídeo presentación Falta Link]()
 ------
 ## Aplicación Bajo Pruebas
 
